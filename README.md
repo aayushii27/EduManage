@@ -1,59 +1,40 @@
 # EduManage – Student Management System
 
-## Project Overview
+EduManage is a full-stack web-based Student Management System designed to simplify and digitalize educational institution activities.
 
-EduManage is a web-based Student Management System designed to simplify and organize educational institution activities through a centralized platform.
+## Features
 
-The system provides separate access for Admin, Teachers and Students, with role-based permissions.
+- Student Management
+- Teacher Management
+- Attendance Management
+- Examination Management
+- Fees Management
+- Authentication and Role-Based Access
+- User Management
+- Admin Analytics Dashboard
+- Student Portal
+- Teacher Portal
+- Reports and CSV Export
+- Notifications and Alerts
 
 ## Technologies Used
 
-- Frontend: Next.js, React.js, JavaScript
-- Backend: Next.js API Routes
-- Database: PostgreSQL
-- ORM: Prisma
-- Authentication: JWT and secure HTTP-only cookies
-- Styling: Tailwind CSS
-- Icons: Lucide React
-
-## Main Modules
-
-1. Student Management
-2. Teacher Management
-3. Attendance Management
-4. Examination Management
-5. Fee Management
-6. User Management
-7. Student Portal
-8. Teacher Portal
-9. Admin Analytics Dashboard
-10. Reports and Exports
-11. Notifications and Alerts
-
-## User Roles
-
-### Admin
-- Manage students and teachers.
-- Manage attendance, examinations and fees.
-- Manage system users.
-- View analytics and reports.
-- Publish notifications.
-
-### Teacher
-- Access permitted student and academic modules.
-- View notifications intended for teachers.
-
-### Student
-- Access personal attendance, examination and fee information.
-- View notifications intended for students.
+- Next.js 16
+- React.js
+- JavaScript
+- Tailwind CSS 4
+- PostgreSQL
+- Prisma ORM
+- Node.js
+- Lucide React
 
 ## Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd edumanage
+git clone https://github.com/aayushii27/EduManage.git
+cd EduManage
 ```
 
 ### 2. Install dependencies
@@ -64,22 +45,15 @@ npm install
 
 ### 3. Configure environment variables
 
-Create a `.env` file and configure your PostgreSQL database connection and authentication secret.
+Create a `.env` file and configure your PostgreSQL database connection and application authentication secret.
 
-Example:
+Do not commit your `.env` file.
 
-```env
-DATABASE_URL="postgresql://USERNAME:PASSWORD@localhost:5432/edumanage_db"
-JWT_SECRET="YOUR_SECRET_KEY"
-```
-
-Use your actual credentials. Never upload `.env` or real passwords to GitHub.
-
-### 4. Run database migrations
+### 4. Set up the database
 
 ```bash
-npx prisma migrate dev
 npx prisma generate
+npx prisma migrate deploy
 ```
 
 ### 5. Start the application
@@ -88,31 +62,37 @@ npx prisma generate
 npm run dev
 ```
 
-Open:
+Open http://localhost:3000 in your browser.
 
-http://localhost:3000
+## Project Structure
 
-## Production Build
-
-```bash
-npm run build
-npm start
+```text
+edumanage/
+├── app/
+├── components/
+├── lib/
+├── prisma/
+├── public/
+├── package.json
+└── README.md
 ```
 
-## Project Objective
+## Testing
 
-The main objective of EduManage is to reduce manual administrative work, improve record management, provide organized academic information and simplify communication between administrators, teachers and students.
+The project modules and functional test cases were tested successfully during development.
 
-## Future Scope
+## Future Enhancements
 
-- Email and SMS notifications.
-- Online fee payment integration.
-- Advanced analytics and reports.
-- Mobile application.
-- Cloud deployment and backup.
+- Online fee payment integration
+- Email and SMS notifications
+- Mobile application support
+- Advanced analytics
+- Cloud deployment
 
-## Developer
+## Author
 
-EduManage – Academic Project
+**Aayushi Gurav**
 
-**Note:** Update this README with your actual repository URL, screenshots and verified project features before submission.
+## License
+
+This project is available for educational and internship purposes.
